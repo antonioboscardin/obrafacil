@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --obra-page: 10 12 16;
+    --obra-surface: 15 15 15;
+    --obra-surface-2: 22 22 22;
+    --obra-surface-3: 30 30 30;
+    --obra-surface-4: 38 38 38;
+    --obra-ink: 242 242 242;
+    --obra-ink-2: 154 154 154;
+    --obra-ink-3: 105 105 105;
+    --background: 0 0% 6%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 9%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 20 80% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 14%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 72% 57%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 100% / 0.07;
+    --input: 0 0% 100% / 0.1;
+    --ring: 20 80% 50%;
+    --radius: 0.875rem;
+  }
+
+  :root[data-theme='light'] {
+    --obra-page: 245 247 250;
+    --obra-surface: 255 255 255;
+    --obra-surface-2: 255 255 255;
+    --obra-surface-3: 241 244 248;
+    --obra-surface-4: 229 234 241;
+    --obra-ink: 24 32 45;
+    --obra-ink-2: 76 88 105;
+    --obra-ink-3: 105 117 132;
+    --background: 210 25% 98%;
+    --foreground: 220 25% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 14%;
+    --secondary: 210 25% 94%;
+    --secondary-foreground: 220 25% 14%;
+    --muted: 210 25% 94%;
+    --muted-foreground: 215 15% 40%;
+    --accent: 210 25% 92%;
+    --accent-foreground: 220 25% 14%;
+    --border: 215 20% 82%;
+    --input: 215 20% 82%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply text-ink font-sans antialiased;
+    background: rgb(var(--obra-page));
+  }
+  ::-webkit-scrollbar { width: 0; height: 0; }
+}
